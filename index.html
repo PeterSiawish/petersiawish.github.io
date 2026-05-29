@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peter Siawish | Software Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- FontAwesome for clean professional icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Subtle animated background container -->
+    <div id="night-sky-bg"></div>
+
+    <header>
+      <div class="header-container">
+        <h1>Peter Siawish</h1>
+        <p class="subtitle">Software Engineer</p>
+        <div class="contact-links">
+          <a href="mailto:petersrood@gmail.com">
+            <i class="fas fa-envelope"></i>
+            Email
+          </a>
+          <a href="https://github.com/PeterSiawish" target="_blank">
+            <i class="fab fa-github"></i>
+            GitHub
+          </a>
+          <a
+            href="https://www.linkedin.com/in/peter-siawish-b1587635b/"
+            target="_blank"
+          >
+            <i class="fab fa-linkedin"></i>
+            LinkedIn
+          </a>
+          <span class="location">
+            <i class="fas fa-map-marker-alt"></i>
+            Portsmouth, UK
+          </span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- About / Profile Summary -->
+      <section id="about">
+        <h2>
+          <i class="fas fa-user-astronaut"></i>
+          About Me
+        </h2>
+        <p>
+          I am a Software Engineering graduate focused on building intelligent
+          backend systems, automation pipelines, and data-driven applications.
+          With a strong foundation in Artificial Intelligence and Full-Stack
+          development, I enjoy transforming complex, unstructured data into
+          clean, scalable, and impactful solutions.
+        </p>
+      </section>
+
+      <!-- Technical Skills -->
+      <section id="skills">
+        <h2>
+          <i class="fas fa-code"></i>
+          Technical Core
+        </h2>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3>Languages</h3>
+            <p>Python, Java, JavaScript, C++, SQL, MATLAB, HTML/CSS, Sass</p>
+          </div>
+          <div class="skill-category">
+            <h3>Frameworks & Tools</h3>
+            <p>
+              Flask, Java Swing, Git/GitHub, Linux (Ubuntu/WSL), SSMS, Jupyter
+              Notebook
+            </p>
+          </div>
+          <div class="skill-category">
+            <h3>Spoken Languages</h3>
+            <p>English (Fluent), Arabic (Fluent), Aramaic (Fluent)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Projects -->
+      <section id="projects">
+        <h2>
+          <i class="fas fa-project-diagram"></i>
+          Featured Projects
+        </h2>
+
+        <div class="project-card featured">
+          <div class="project-header">
+            <h3>PortiBot: Intelligent CV Analysis & Portfolio Generator</h3>
+            <span class="tech-tag">Flask</span>
+            <span class="tech-tag">Gemini API</span>
+            <span class="tech-tag">SQLite</span>
+          </div>
+          <p>
+            Developed a full-stack web application designed to automate
+            structured skill extraction and dynamic portfolio generation for
+            computing graduates. Features an asynchronous pipeline parsing
+            PDF/DOCX files, scrubbing PII via Microsoft Presidio for privacy,
+            and utilizing the Google Gen AI SDK alongside Sentence Transformers
+            to deliver role-specific employability feedback.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <h3>Grid Heartbeat Monitor</h3>
+            <span class="award-tag">
+              <i class="fas fa-trophy"></i>
+              1st Place Hackathon Winner
+            </span>
+          </div>
+          <div class="project-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">NeRDA API</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <p>
+            Abstracted complex time-series substation voltage data into an
+            intuitive "medical metaphor" health dashboard tracking critical 33kV
+            tolerance limits. Programmed a dynamic, full-screen historical
+            visualization modal charting 8-hour voltage trends against active
+            nominal, sag, and spike thresholds.
+          </p>
+        </div>
+      </section>
+
+      <!-- Experience & Education -->
+      <section id="timeline">
+        <h2>
+          <i class="fas fa-history"></i>
+          Experience & Education
+        </h2>
+        <div class="timeline-item">
+          <h4>Software Engineering Intern</h4>
+          <p class="timeline-meta">
+            Artificial Intelligence and Innovation Centre (AIIC) | Feb – Mar
+            2025
+          </p>
+          <p>
+            Developed automated Python scraping scripts using BeautifulSoup and
+            Selenium, implemented OCR document processing pipelines to parse
+            complex PDF streams, and built/fine-tuned a CNN image classifier
+            achieving ~90% accuracy.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>BSc (Hons) in Software Engineering</h4>
+          <p class="timeline-meta">
+            University of Portsmouth | Sep 2025 – June 2026
+          </p>
+          <p>
+            Predicted First Class Honours. Core focuses: Artificial
+            Intelligence, Internet of Things, Final Year Dissertation.
+          </p>
+        </div>
+
+        <div class="timeline-item">
+          <h4>BSc in Software Engineering</h4>
+          <p class="timeline-meta">
+            University of Kurdistan Hawler (UKH) | 2022 – 2025
+          </p>
+          <p>Achieved a 4.0 GPA (Average 95/100).</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Peter Siawish</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
