@@ -167,6 +167,12 @@ section h2 i {
   flex-grow: 1;
 }
 
+.project-header h3 a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
 .tech-tag {
   background: var(--border-color);
   color: var(--accent-color);
